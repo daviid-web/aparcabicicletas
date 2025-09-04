@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="500.0" style="-fx-background-color: #2D7AC2;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="aparcabicicletas.controller.AparcabicicletasController">
+   <children>
+      <ComboBox fx:id="barriosBox" layoutX="73.0" layoutY="14.0" onAction="#seleccionaBarrio" prefWidth="150.0" />
+      <Label layoutX="26.0" layoutY="18.0" text="Barrio" textFill="#fffafa" />
+      <ListView fx:id="aparcabicicletaLista" layoutX="30.0" layoutY="66.0" prefHeight="406.0" prefWidth="440.0" style="-fx-background-color: #00FFFF;" />
+   </children>
+</AnchorPane>
